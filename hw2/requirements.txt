@@ -11,3 +11,4 @@ ipykernel>=6.29.0
 torch>=2.2.0
 implicit>=0.7.0
 transformers>=4.40.0
+lightgbm>=4.0.0
